@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>Paperdesk — PDF Viewer</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Paperdesk home"><img src="icon.svg" alt=""><span>Paperdesk</span></a>
+  <span class="divider"></span><span class="product">PDF Viewer</span>
+  <div class="top-right"><span class="privacy"><span class="dot"></span> Local processing</span>
+  <button id="open" class="primary">Open PDF</button></div>
+  <input id="file" type="file" accept=".pdf,application/pdf" hidden>
+</header>
+<main id="welcome" class="welcome">
+  <section class="intro">
+    <div class="eyebrow">YOUR DOCUMENT WORKSPACE</div>
+    <h1>Read PDFs with ease.</h1>
+    <p>Open a document to read, search and navigate it right in your browser.</p>
+    <div id="drop" class="drop" tabindex="0" role="button" aria-label="Choose a PDF file">
+      <div class="upload-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg></div>
+      <strong>Drop a PDF here</strong><span>or <b>browse files</b> on your device</span>
+    </div>
+    <button id="sample" class="link-button">Try a sample PDF <span aria-hidden="true">→</span></button>
+    <div class="note">Files stay on your device. No account required.</div>
+  </section>
+</main>
+<main id="viewer" hidden>
+  <div class="toolbar">
+    <button id="sidebarToggle" title="Toggle page list" aria-label="Toggle page list">Pages</button>
+    <span class="divider"></span>
+    <button id="prev" title="Previous page" aria-label="Previous page">‹</button>
+    <label class="page-label"><span class="sr">Page number</span><input id="page" type="number" min="1" value="1"><span id="total">/ 1</span></label>
+    <button id="next" title="Next page" aria-label="Next page">›</button>
+    <span class="divider"></span>
+    <button id="minus" aria-label="Zoom out">−</button><span id="zoom">100%</span><button id="plus" aria-label="Zoom in">+</button>
+    <button id="fit">Fit width</button><button id="rotate" title="Rotate page">Rotate</button>
+    <div class="toolbar-end"><button id="findToggle">Find</button><button id="print">Print</button><button id="download">Download</button></div>
+  </div>
+  <div id="searchbar" hidden><label for="query">Find in document</label><input id="query" type="search" placeholder="Search text"><button id="searchButton">Search</button><span id="searchStatus" role="status"></span><select id="results" aria-label="Search results" hidden></select></div>
+  <div class="workspace">
+    <aside id="sidebar"><div class="side-title">PAGES</div><div id="pageList"></div></aside>
+    <section class="stage" id="stage" aria-label="PDF page"><div id="sheet"><canvas id="canvas"></canvas><div id="textLayer" class="textLayer"></div></div></section>
+  </div>
+  <footer><span id="filename"></span><span id="details"></span></footer>
+</main>
+<div id="printArea" aria-hidden="true"></div>
+<div id="message" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body></html>

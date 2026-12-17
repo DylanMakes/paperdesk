@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 463 >>
+stream
+0.33 0.41 0.92 rg 0 735 612 57 re f
+BT /F1 28 Tf 0.08 0.12 0.22 rg 48 665 Td (Welcome to Paperdesk) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 610 Td (A sample document for exploring the PDF viewer.) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 578 Td (Use the page controls to move between pages.) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 546 Td (Try searching for document or changing the zoom.) Tj ET
+BT /F1 10 Tf 0.4 0.45 0.55 rg 48 35 Td (Paperdesk sample - 1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 444 >>
+stream
+0.33 0.41 0.92 rg 0 735 612 57 re f
+BT /F1 28 Tf 0.08 0.12 0.22 rg 48 665 Td (Reading documents) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 610 Td (Open a PDF from your device using Open PDF.) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 578 Td (Select text on a page to copy it.) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 546 Td (Use Fit width to bring the page back into view.) Tj ET
+BT /F1 10 Tf 0.4 0.45 0.55 rg 48 35 Td (Paperdesk sample - 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 435 >>
+stream
+0.33 0.41 0.92 rg 0 735 612 57 re f
+BT /F1 28 Tf 0.08 0.12 0.22 rg 48 665 Td (Your workspace) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 610 Td (PDF files are processed on your device.) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 578 Td (Download saves a copy of the original document.) Tj ET
+BT /F1 14 Tf 0.22 0.28 0.38 rg 48 546 Td (Thank you for trying Paperdesk.) Tj ET
+BT /F1 10 Tf 0.4 0.45 0.55 rg 48 35 Td (Paperdesk sample - 3) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000199 00000 n 
+0000000325 00000 n 
+0000000838 00000 n 
+0000000964 00000 n 
+0000001458 00000 n 
+0000001584 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+2069
+%%EOF
