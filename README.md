@@ -2,7 +2,7 @@
 
 A lightweight, fast-to-open PDF viewer with a simple interface. Open, search, rotate and print PDFs locally.
 
-[Download the macOS app](https://github.com/coachdylanandrews-source/paperdesk/releases/latest)
+[Download the macOS app](https://github.com/coachdylanandrews-source/paperdesk/releases/tag/v1.1.1)
 
 A lightweight, local-first PDF viewer for browsers and macOS. Open a file, navigate pages, search text, zoom, rotate, print and download the original document. No account, external API or upload is required.
 
